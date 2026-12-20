@@ -1,8 +1,10 @@
 # Park Labs CSV Toolkit (free)
 
+**Try it live in your browser (100% offline, nothing uploaded): https://parklabs-dev.github.io/csv-toolkit-free/**
+
 Split, merge and preview CSV files **100% offline**. Your files never leave your computer: everything runs inside your browser, with no uploads, no network calls and no analytics.
 
-The free edition is a single file, `csv-toolkit.html`. Pro ($9, a separate download) adds more split modes, merging files with different headers, duplicate removal, comparing two files, cleaning, bank-export conversion and a command-line version.
+The free edition is a single file, `csv-toolkit.html`. Pro ($9, a separate download) adds more split modes, merging files with different headers, duplicate removal, comparing two files, cleaning and bank-export conversion.
 
 ## What the free version does
 
@@ -49,7 +51,6 @@ Tested in Chrome; should work in modern browsers. The page includes a Content Se
 | Compare (diff) two CSV files by key: added, removed, changed | Pro | Yes |
 | Clean: trim spaces, convert encoding to UTF-8, normalize line endings, remove empty rows | Pro | Yes |
 | Bank CSV export to budget tracker rows | Pro | Yes |
-| Command-line version (Node.js) | Pro | Yes |
 
 In the free version, each Pro feature is shown with a **Pro** button that opens the Pro checkout: https://parklabs-checkout-mainnet.ops-checkout.workers.dev
 
@@ -57,26 +58,11 @@ In the free version, each Pro feature is shown with a **Pro** button that opens 
 
 ## CSV Toolkit Pro
 
-Pro is a separate single-file download, `csv-toolkit-pro.html`, plus the command-line edition `csv-toolkit-cli.js` (needs Node.js 18 or newer). Pro is licensed to the buyer for personal use. No sharing, redistribution or resale.
-
-Command-line examples:
-
-```
-node csv-toolkit-cli.js split big.csv --rows 100000
-node csv-toolkit-cli.js split big.csv --size 10MB --zip parts.zip
-node csv-toolkit-cli.js split sales.csv --column region
-node csv-toolkit-cli.js split sales.csv --date order_date --by month
-node csv-toolkit-cli.js split big.csv --parts 4
-node csv-toolkit-cli.js merge jan.csv feb.csv --map "feb.csv:full_name=name"
-node csv-toolkit-cli.js dedupe customers.csv --keys email --keep last
-node csv-toolkit-cli.js diff old.csv new.csv --key id
-node csv-toolkit-cli.js clean export.csv --lf
-node csv-toolkit-cli.js bank statement.csv
-```
+Pro is a separate single-file download, `csv-toolkit-pro.html`. Pro is licensed to the buyer for personal use, with no sharing, redistribution or resale.
 
 ## Privacy
 
-100% offline: your files are read and processed locally in your browser (or by Node.js for the command-line edition). The toolkit makes no network requests, uploads nothing, and includes no analytics or tracking. You can confirm this in your browser's developer tools (Network tab), or by disconnecting from the internet before use.
+100% offline: your files are read and processed locally in your browser. The toolkit makes no network requests, uploads nothing, and includes no analytics or tracking. You can confirm this in your browser's developer tools (Network tab), or by disconnecting from the internet before use.
 
 ## Support
 
@@ -85,7 +71,7 @@ Open an issue in the public GitHub repository for bug reports or questions about
 
 ## License
 
-The MIT License applies to the free version only. See [LICENSE](LICENSE). The Pro edition is licensed to the buyer for personal use, with no sharing, redistribution or resale; see `release-pro/LICENSE-Pro.txt` in the Pro download. The third-party components keep their own MIT licenses.
+The MIT License applies to the free version only. See [LICENSE](LICENSE). The Pro edition is licensed to the buyer for personal use, with no sharing, redistribution or resale. The third-party components keep their own MIT licenses.
 
 ## Credits and third-party licenses
 
